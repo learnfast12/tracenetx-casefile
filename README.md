@@ -40,4 +40,4 @@ This repo is a clean copy containing only the contest work, so its history start
 Live demo of the earlier project: https://tracenetx-ten.vercel.app
 
 ## Tools
-Relate (relate-db 1.5.0), FastAPI, pandas. AI tools used: Claude (Anthropic) for planning, code review and debugging, and it wrote `app.py`, `graph_view.py` and the README text. `backend/case_file.py` and `backend/roles.py` were written by me; [CHANGE THIS SENTENCE IF AI HELPED WITH THEM].
+Relate (relate-db 1.5.0), FastAPI, pandas. AI tools used: Claude (Anthropic) for planning, code review and debugging, and it wrote `app.py`, `graph_view.py` and the README text. `backend/case_file.py` and `backend/roles.py` were written by me.
